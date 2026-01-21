@@ -1,0 +1,34 @@
+{
+  "companies": [
+    {
+      "id": "company1",
+      "name": "Client Corporation",
+      "passwordHash": "$2a$10$YourHashedPasswordHere",
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "company2",
+      "name": "Another Client Inc",
+      "passwordHash": "$2a$10$AnotherHashedPasswordHere",
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc1",
+      "companyId": ["company1"],
+      "name": "Q1 Financial Report",
+      "description": "Complete financial analysis and projections for Q1 2024",
+      "pdfUrl": "https://example.com/path/to/document1.pdf",
+      "uploadedAt": "2024-01-15T10:30:00.000Z"
+    },
+    {
+      "id": "doc2",
+      "companyId": ["company1", "company2"],
+      "name": "Security Audit",
+      "description": "Annual security compliance and infrastructure audit report",
+      "pdfUrl": "https://example.com/path/to/document2.pdf",
+      "uploadedAt": "2024-01-20T14:45:00.000Z"
+    }
+  ]
+}
